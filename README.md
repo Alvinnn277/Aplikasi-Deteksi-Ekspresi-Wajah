@@ -8,6 +8,19 @@
 **Proyek Kelompok UTS & UAS — Pengantar Algoritma Deep Learning**  
 **Dataset:** FER-2013 | **Model final:** ResNet18 Fine-tuning | **Aplikasi:** Versi 2
 
+## Unduh Model Terlatih
+
+Bobot model ResNet18 Fine-tuning tersedia pada halaman [GitHub Releases](../../releases/latest).
+
+1. Unduh file `best_model.pt`.
+2. Buat folder `models/` pada direktori utama proyek jika belum tersedia.
+3. Masukkan file `best_model.pt` ke folder `models/`.
+4. Jalankan aplikasi sesuai panduan instalasi.
+
+Pengguna tidak perlu melakukan pelatihan ulang model.
+
+Paket proyek lengkap juga tersedia pada halaman GitHub Releases.
+
 ## 1. Deskripsi proyek
 
 Deteksi Ekspresi Wajah merupakan aplikasi berbasis web yang mengimplementasikan deep learning untuk mengklasifikasikan ekspresi visual wajah ke dalam tujuh kelas. Pengguna dapat menggunakan webcam secara langsung atau mengunggah gambar. Sistem mendeteksi lokasi wajah, melakukan preprocessing, dan menghasilkan prediksi kelas beserta skor confidence, distribusi skor softmax, serta visualisasi Grad-CAM jika diaktifkan.
