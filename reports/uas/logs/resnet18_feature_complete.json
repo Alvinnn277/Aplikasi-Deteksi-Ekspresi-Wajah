@@ -1,0 +1,13 @@
+{
+  "name": "resnet18_feature",
+  "arch": "resnet18",
+  "config": "{\"augment\": true, \"batch\": 64, \"bn\": true, \"dropout\": 0.3, \"freeze\": true, \"lr\": 0.001, \"weight_decay\": 0.0001, \"weighted\": true}",
+  "val_macro_f1": 0.34251587155805446,
+  "best_epoch": 7,
+  "seconds": 388.75950622558594,
+  "parameters": 11180103,
+  "trainable_parameters": 3591,
+  "path": "/content/drive/MyDrive/FER_UAS_runs/full/models/resnet18_feature.pt",
+  "max_epochs": 15,
+  "seed": 42
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ablation_no_bn",
+  "arch": "advanced",
+  "config": "{\"augment\": true, \"batch\": 128, \"bn\": false, \"dropout\": 0.3, \"lr\": 0.0003, \"weight_decay\": 0.0001, \"weighted\": true}",
+  "val_macro_f1": 0.4278229015192431,
+  "best_epoch": 24,
+  "seconds": 420.0093150138855,
+  "parameters": 436975,
+  "trainable_parameters": 436975,
+  "path": "/content/drive/MyDrive/FER_UAS_runs/full/models/ablation_no_bn.pt",
+  "max_epochs": 25,
+  "seed": 42
+}

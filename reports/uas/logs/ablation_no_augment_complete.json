@@ -1,0 +1,13 @@
+{
+  "name": "ablation_no_augment",
+  "arch": "advanced",
+  "config": "{\"augment\": false, \"batch\": 128, \"bn\": true, \"dropout\": 0.3, \"lr\": 0.0003, \"weight_decay\": 0.0001, \"weighted\": true}",
+  "val_macro_f1": 0.5423698407674218,
+  "best_epoch": 24,
+  "seconds": 349.84011673927307,
+  "parameters": 437567,
+  "trainable_parameters": 437567,
+  "path": "/content/drive/MyDrive/FER_UAS_runs/full/models/ablation_no_augment.pt",
+  "max_epochs": 25,
+  "seed": 42
+}

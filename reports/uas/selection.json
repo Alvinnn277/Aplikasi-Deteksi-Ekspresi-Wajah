@@ -1,0 +1,13 @@
+{
+  "name": "resnet18_finetune",
+  "arch": "resnet18",
+  "config": "{\"augment\": true, \"batch\": 64, \"bn\": true, \"dropout\": 0.3, \"freeze\": false, \"lr\": 0.0001, \"weight_decay\": 0.0001, \"weighted\": true}",
+  "val_macro_f1": 0.6320046427650023,
+  "best_epoch": 15,
+  "seconds": 531.4167783260345,
+  "parameters": 11180103,
+  "trainable_parameters": 11180103,
+  "path": "/content/drive/MyDrive/FER_UAS_runs/full/models/resnet18_finetune.pt",
+  "max_epochs": 15,
+  "seed": 42
+}

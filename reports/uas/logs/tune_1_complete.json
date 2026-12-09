@@ -1,0 +1,13 @@
+{
+  "name": "tune_1",
+  "arch": "advanced",
+  "config": "{\"augment\": true, \"batch\": 128, \"bn\": true, \"dropout\": 0.3, \"lr\": 0.001, \"weight_decay\": 0.0001, \"weighted\": true}",
+  "val_macro_f1": 0.47031925697054733,
+  "best_epoch": 8,
+  "seconds": 138.17201352119446,
+  "parameters": 437567,
+  "trainable_parameters": 437567,
+  "path": "/content/drive/MyDrive/FER_UAS_runs/full/models/tune_1.pt",
+  "max_epochs": 8,
+  "seed": 42
+}

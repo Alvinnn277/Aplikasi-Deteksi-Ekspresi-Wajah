@@ -1,0 +1,13 @@
+{
+  "name": "ablation_no_dropout",
+  "arch": "advanced",
+  "config": "{\"augment\": true, \"batch\": 128, \"bn\": true, \"dropout\": 0.0, \"lr\": 0.0003, \"weight_decay\": 0.0001, \"weighted\": true}",
+  "val_macro_f1": 0.5761024702720378,
+  "best_epoch": 24,
+  "seconds": 420.88422536849976,
+  "parameters": 437567,
+  "trainable_parameters": 437567,
+  "path": "/content/drive/MyDrive/FER_UAS_runs/full/models/ablation_no_dropout.pt",
+  "max_epochs": 25,
+  "seed": 42
+}

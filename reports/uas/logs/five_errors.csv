@@ -1,0 +1,6 @@
+path,true,predicted,confidence,review_hypothesis
+test/surprise/PrivateTest_97558106.jpg,surprise,happy,0.9999470710754395,"Periksa kesamaan ciri ekspresi, pose, oklusi, kualitas citra, kemungkinan label ambigu; verifikasi visual manual."
+test/fear/PrivateTest_67293139.jpg,fear,angry,0.9998190999031067,"Periksa kesamaan ciri ekspresi, pose, oklusi, kualitas citra, kemungkinan label ambigu; verifikasi visual manual."
+test/neutral/PrivateTest_29418341.jpg,neutral,sad,0.9994914531707764,"Periksa kesamaan ciri ekspresi, pose, oklusi, kualitas citra, kemungkinan label ambigu; verifikasi visual manual."
+test/sad/PublicTest_82715678.jpg,sad,angry,0.9993763566017151,"Periksa kesamaan ciri ekspresi, pose, oklusi, kualitas citra, kemungkinan label ambigu; verifikasi visual manual."
+test/angry/PrivateTest_66928656.jpg,angry,disgust,0.9985502362251282,"Periksa kesamaan ciri ekspresi, pose, oklusi, kualitas citra, kemungkinan label ambigu; verifikasi visual manual."

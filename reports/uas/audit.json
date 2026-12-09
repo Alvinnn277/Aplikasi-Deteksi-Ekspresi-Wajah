@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "train": 24220,
+    "val": 2692,
+    "test": 7178
+  },
+  "unique_pixel_hashes": {
+    "train": 24220,
+    "val": 2692,
+    "test": 7092
+  },
+  "overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

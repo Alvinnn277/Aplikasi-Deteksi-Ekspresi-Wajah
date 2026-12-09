@@ -1,0 +1,13 @@
+{
+  "name": "ablation_no_weighted",
+  "arch": "advanced",
+  "config": "{\"augment\": true, \"batch\": 128, \"bn\": true, \"dropout\": 0.3, \"lr\": 0.0003, \"weight_decay\": 0.0001, \"weighted\": false}",
+  "val_macro_f1": 0.5266813634493237,
+  "best_epoch": 20,
+  "seconds": 431.45477843284607,
+  "parameters": 437567,
+  "trainable_parameters": 437567,
+  "path": "/content/drive/MyDrive/FER_UAS_runs/full/models/ablation_no_weighted.pt",
+  "max_epochs": 25,
+  "seed": 42
+}

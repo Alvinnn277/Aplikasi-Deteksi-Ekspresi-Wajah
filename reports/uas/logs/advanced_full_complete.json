@@ -1,0 +1,13 @@
+{
+  "name": "advanced_full",
+  "arch": "advanced",
+  "config": "{\"augment\": true, \"batch\": 128, \"bn\": true, \"dropout\": 0.3, \"lr\": 0.0003, \"weight_decay\": 0.0001, \"weighted\": true}",
+  "val_macro_f1": 0.5489453160811786,
+  "best_epoch": 25,
+  "seconds": 424.9450786113739,
+  "parameters": 437567,
+  "trainable_parameters": 437567,
+  "path": "/content/drive/MyDrive/FER_UAS_runs/full/models/advanced_full.pt",
+  "max_epochs": 25,
+  "seed": 42
+}

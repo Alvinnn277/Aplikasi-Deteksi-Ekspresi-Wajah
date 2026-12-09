@@ -1,0 +1,8 @@
+{
+  "mode": "full",
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.16",
+  "seed": 42,
+  "selection": "validation macro-F1 only"
+}

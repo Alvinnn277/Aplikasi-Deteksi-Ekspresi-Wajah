@@ -1,0 +1,5 @@
+name,arch,config,val_macro_f1,best_epoch,seconds,parameters,trainable_parameters,path,max_epochs,seed
+tune_1,advanced,"{""augment"": true, ""batch"": 128, ""bn"": true, ""dropout"": 0.3, ""lr"": 0.001, ""weight_decay"": 0.0001, ""weighted"": true}",0.47031925697054733,8,138.17201352119446,437567,437567,/content/drive/MyDrive/FER_UAS_runs/full/models/tune_1.pt,8,42
+tune_2,advanced,"{""augment"": true, ""batch"": 128, ""bn"": true, ""dropout"": 0.3, ""lr"": 0.0003, ""weight_decay"": 0.0001, ""weighted"": true}",0.479330987339134,8,135.23409271240234,437567,437567,/content/drive/MyDrive/FER_UAS_runs/full/models/tune_2.pt,8,42
+tune_3,advanced,"{""augment"": true, ""batch"": 128, ""bn"": true, ""dropout"": 0.5, ""lr"": 0.001, ""weight_decay"": 0.0001, ""weighted"": true}",0.3959594692693445,7,137.27002501487732,437567,437567,/content/drive/MyDrive/FER_UAS_runs/full/models/tune_3.pt,8,42
+tune_4,advanced,"{""augment"": true, ""batch"": 128, ""bn"": true, ""dropout"": 0.5, ""lr"": 0.0003, ""weight_decay"": 0.0001, ""weighted"": true}",0.3942491160582165,7,139.25907230377197,437567,437567,/content/drive/MyDrive/FER_UAS_runs/full/models/tune_4.pt,8,42
